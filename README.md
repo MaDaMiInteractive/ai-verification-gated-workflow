@@ -105,7 +105,6 @@ ALL SELF-CHECKS PASSED.
 - [GitHub REST API](https://docs.github.com/en/rest)
 - [Superteam Earn](https://earn.superteam.fun/)
 - [Telegram Bot API](https://core.telegram.org/bots/api)
-- [Google Antigravity](https://antigravity.google/)
 
 ---
 
